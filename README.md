@@ -35,9 +35,23 @@ shasum -a 256 -c --ignore-missing SHA256SUMS.txt
 
 From 0.34.0, the Mac app is signed by Shahin Pirooz and notarized by Apple, so it opens normally. Older Mac versions aren't: the first time, right-click Motiv in Applications and choose **Open**. Windows builds aren't code-signed yet: if SmartScreen appears, choose **More info → Run anyway**.
 
+## System requirements
+
+| | Minimum | Recommended |
+| --- | --- | --- |
+| Memory (RAM) | 8 GB | 16 GB |
+| Free disk | 5 GB | 15 GB |
+| Summary model on this computer | Qwen 3.5 2B or 4B | Qwen 3.5 9B |
+
+- macOS 14.2 or later, Apple Silicon or Intel
+- Windows 10 or 11, 64-bit (x64)
+- Linux x64: Ubuntu 22.04, Debian 12 or another distribution from 2022 or later, with PulseAudio or PipeWire
+
+The minimum covers transcription (Parakeet, about 0.7 GB) and one summary model, which load at different times. Below the minimum, local summary models (built-in and Ollama) are unavailable and cloud providers still work. **Settings > Getting started > System check** in the app compares your computer with these.
+
 ## Updates
 
-Motiv checks for updates on its own, or use **About → Check for Updates**. When a new version is out, download it and install it over the old one (on Linux, install the new `.deb` or replace the AppImage). Your meetings and settings stay. Each release lists its highlights; **About → What's new** in the app has the full notes.
+Motiv 0.38.0 and later update themselves: they download a signed update in the background and install it when you click **Restart to update**. **About > Check for Updates** checks now. Versions up to 0.37.4 can't update themselves; install the latest version once from https://emruz.com/motiv/download. Your meetings and settings stay.
 
 ## Help
 
